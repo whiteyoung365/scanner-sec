@@ -1,0 +1,6 @@
+/swagger-ui.html
+/swagger-ui/index.html
+/v2/api-docs
+/v3/api-docs
+/docs
+/api/swagger-ui.html
